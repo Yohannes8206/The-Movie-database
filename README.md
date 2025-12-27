@@ -1,16 +1,59 @@
-# React + Vite
+Movie Database App
+A simple React application built using React Router v6 to practice routing, dynamic parameters, and query string handling.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Task Overview
 
-Currently, two official plugins are available:
+The task was to build a mini movie browsing app with the following pages:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A Home Page that lists movie titles
 
-## React Compiler
+A Movie Detail Page that displays a movie’s ID using URL params
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A Search Page that filters movies using query parameters
 
-## Expanding the ESLint configuration
+This project focuses on learning routing concepts in React.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✅ Features Implemented
+✔ Routing
+
+Implemented React Router with multiple routes
+
+Navigation using <Link>
+
+✔ Home Page (/)
+
+Displays a welcome message
+
+Shows a list of movies
+
+Clicking a movie navigates to its detail page
+
+✔ Movie Detail Page (/movie/:id)
+
+Uses useParams()
+
+Reads movie ID from the URL
+
+Displays: “Now showing details for Movie #ID”
+
+✔ Search Page (/search)
+
+Includes a “Filter by Comedy” button
+
+Uses useSearchParams()
+
+Updates URL to /search?genre=comedy
+
+Displays the current selected genre
+
+<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/978cd14f-115a-4c3f-9773-87e955e22dbc" />
+
+
+🚀 How to Run the Project
+npm install
+npm run dev
+
+
+Then open the local URL shown in the terminal.
+📊 Screenshots
+
